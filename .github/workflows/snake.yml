@@ -1,9 +1,14 @@
-name: Generate Snake Animation
+name: Generate Profile Images
 
 on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - .github/workflows/snake.yml
+      - scripts/stats-card.mjs
 
 permissions:
   contents: write
@@ -14,6 +19,8 @@ jobs:
     timeout-minutes: 5
 
     steps:
+      - uses: actions/checkout@v7
+
       - name: Generate snake animation
         uses: Platane/snk/svg-only@v3
         with:
@@ -22,7 +29,12 @@ jobs:
             dist/github-snake.svg?color_snake=#00a63c&color_dots=#eff2f5,#ffddd6,#ffb4a6,#f57864,#cf4534
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#00c647&color_dots=#151b23,#300101,#450303,#6e0f0f,#c70000
 
-      - name: Publish snake animation
+      - name: Generate stats card
+        run: node scripts/stats-card.mjs "$GITHUB_REPOSITORY_OWNER" dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish images
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: snk-output
