@@ -1,0 +1,55 @@
+<svg width="495" height="280" viewBox="0 0 495 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mikkel&#39;s GitHub Stats">
+  <title>Mikkel&#39;s GitHub Stats</title>
+  <style>
+    .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #1f2328; animation: fadeIn .8s ease-in-out forwards; }
+    .label { font: 400 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #24292f; }
+    .value { font: 700 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #24292f; }
+    .grade { font: 800 20px 'Segoe UI', Ubuntu, Sans-Serif; fill: #1f2328; }
+    .percent { font: 600 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #24292f; opacity: 0.7; }
+    .row { opacity: 0; animation: fadeIn .3s ease-in-out forwards; }
+    .ring { animation: ringFill 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    @keyframes fadeIn { from { opacity: 0 } to { opacity: 1 } }
+    @keyframes ringFill { from { stroke-dashoffset: 251.32741228718345 } }
+    @media (prefers-reduced-motion: reduce) {
+      .title, .row, .ring { animation: none; opacity: 1; }
+    }
+  </style>
+  <rect width="495" height="280" fill="#ffffff"/>
+  <text x="25" y="43" class="title">Mikkel&#39;s GitHub Stats</text>
+  <g class="row" style="animation-delay:0ms">
+    <text x="25" y="72.5" class="label">Contributions (Past Year):</text>
+    <text x="350" y="72.5" class="value" text-anchor="end">4,214</text>
+  </g>
+  <g class="row" style="animation-delay:150ms">
+    <text x="25" y="97.5" class="label">Commits (Past Year):</text>
+    <text x="350" y="97.5" class="value" text-anchor="end">446</text>
+  </g>
+  <g class="row" style="animation-delay:300ms">
+    <text x="25" y="122.5" class="label">Contributions This Week:</text>
+    <text x="350" y="122.5" class="value" text-anchor="end">87</text>
+  </g>
+  <g class="row" style="animation-delay:450ms">
+    <text x="25" y="147.5" class="label">Current Streak:</text>
+    <text x="350" y="147.5" class="value" text-anchor="end">5 days</text>
+  </g>
+  <g class="row" style="animation-delay:600ms">
+    <text x="25" y="172.5" class="label">Pull Requests:</text>
+    <text x="350" y="172.5" class="value" text-anchor="end">101</text>
+  </g>
+  <g class="row" style="animation-delay:750ms">
+    <text x="25" y="197.5" class="label">Issues Opened:</text>
+    <text x="350" y="197.5" class="value" text-anchor="end">13</text>
+  </g>
+  <g class="row" style="animation-delay:900ms">
+    <text x="25" y="222.5" class="label">Public Repos:</text>
+    <text x="350" y="222.5" class="value" text-anchor="end">6</text>
+  </g>
+  <g class="row" style="animation-delay:1050ms">
+    <text x="25" y="247.5" class="label">Total Stars Earned:</text>
+    <text x="350" y="247.5" class="value" text-anchor="end">4</text>
+  </g>
+  <circle cx="425" cy="160" r="40" fill="none" stroke="#d0d7de" stroke-width="5" opacity="0.3"/>
+  <circle cx="425" cy="160" r="40" fill="none" stroke="#1f2328" stroke-width="5" stroke-linecap="round" stroke-dasharray="251.32741228718345" stroke-dashoffset="35.18583772020568" transform="rotate(-90 425 160)" class="ring"/>
+  <text x="425" y="154" text-anchor="middle" class="grade">A+</text>
+  <text x="425" y="172" text-anchor="middle" class="percent">86%</text>
+</svg>
